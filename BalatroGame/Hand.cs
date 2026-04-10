@@ -5,6 +5,7 @@ using System.Text;
 namespace BalatroGame
 {
     public class Hand
+        
     {
         public List<Card> Cards { get; set; }
 
